@@ -6,8 +6,4 @@ AAROH is a digital heritage and research platform for exploring the writings, sp
 
 Built with React, Vite, FastAPI, FAISS, and modern AI retrieval technologies. The project includes a structured archive, interactive heritage map, chronological timeline, AI Research Assistant, and source-aware archival data.
 
-## Run Locally
 
-```bash
-npm install
-npm run dev
